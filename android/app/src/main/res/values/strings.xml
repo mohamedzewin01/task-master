@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fb_login_protocol_scheme">fb1825166098205444</string>
+    <string name="app_name">easacc</string>
+    <string name="facebook_app_id">1825166098205444</string>
+    <string name="facebook_client_token">46e6335199169ff495eef688f8803e6f</string>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "968052936402",
+    "project_id": "easacc-task-74249",
+    "storage_bucket": "easacc-task-74249.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:968052936402:android:b64b9c8af7bc9a3076670b",
+        "android_client_info": {
+          "package_name": "com.example.easacc_task"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgl8_taBtAoyFQXqwuiNyepjzW35h7kvY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
